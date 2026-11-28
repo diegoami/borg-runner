@@ -103,7 +103,7 @@ A run records the seed, the build identity (commit, patch hash, binary hash),
 every key in order, every screen, and the agent's memory and stated reason per
 decision. **Seed plus keys is the whole of determinism** — the same tree and
 the same keys give the same game, byte for byte. That is also the format
-better-borg-c's death corpus ships as `input.txt`, so a run here can be
+patched-borg-c's death corpus ships as `input.txt`, so a run here can be
 replayed by their tools and ours.
 
 ## D7. Replay, and handing over to a person

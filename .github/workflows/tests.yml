@@ -22,6 +22,9 @@ jobs:
       - name: Clone the pinned sources
         run: bash scripts/setup.sh
 
+      - name: Install native build dependencies
+        run: sudo apt-get update && sudo apt-get install -y libx11-dev
+
       - name: Install
         run: pip install -e '.[test]'
 
