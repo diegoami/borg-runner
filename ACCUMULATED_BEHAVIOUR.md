@@ -6,7 +6,7 @@ second archived life and its death at a locked door. Edition 4 adds the
 Priest's second life - CL3, the best Priest so far - and the first Ranger,
 whose report is the corpus's movement measurement.)*
 
-**Who this is for.** [borg-reborn-rs](https://github.com/diegoami/borg-rs),
+**Who this is for.** [Parametrized-Borg](https://github.com/diegoami/Parametrized-Borg),
 the Rust Borg being rebuilt, and anyone else outside this repository. It is
 the companion to [ACCUMULATED_KNOWLEDGE.md](ACCUMULATED_KNOWLEDGE.md): that
 file is what the corpus *knows*; this one is *who played well enough to copy*.

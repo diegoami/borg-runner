@@ -212,7 +212,7 @@ to replace it.
 One document is written **outward**, for the consumer rather than for the next
 player: [ACCUMULATED_KNOWLEDGE.md](ACCUMULATED_KNOWLEDGE.md), a distillation
 of every run's **report** with the evidence attached and the confidence
-stated, for **borg-reborn-rs** — the Rust Borg being rebuilt — and for anyone
+stated, for **Parametrized-Borg**, the Angband Borg tuned for survivability and long-term play, and for anyone
 who wants what the runs learned without reading ten reports.
 
 ```sh

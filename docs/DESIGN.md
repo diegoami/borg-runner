@@ -273,7 +273,7 @@ saw each other is stronger evidence than one run revising itself.
 
 ## D16. One document is written outward, and no player reads it
 
-The runs produce knowledge for somebody else: **borg-reborn-rs**, the Rust
+The runs produce knowledge for somebody else: **Parametrized-Borg**, the Rust
 Borg being rebuilt, which plays this game without reading a manual and cannot
 ask a run what it meant. `ACCUMULATED_KNOWLEDGE.md` at the root is that
 hand-over — a distillation of the *reports*, with the evidence attached and

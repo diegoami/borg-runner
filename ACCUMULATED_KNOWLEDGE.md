@@ -16,7 +16,7 @@ from play: what actually cuts a key string (`disturb()` and its list), what
 each movement command is worth per ask, and that the status line's `Light N`
 is the square's light, not the torch's.**)*
 
-**Who this is for.** [borg-reborn-rs](https://github.com/diegoami/borg-rs),
+**Who this is for.** [Parametrized-Borg](https://github.com/diegoami/Parametrized-Borg),
 the Rust Borg being rebuilt, and anyone else outside this repository. The
 process that produces it is [docs/EXPORT.md](docs/EXPORT.md); it is rewritten
 from time to time, not after every run.

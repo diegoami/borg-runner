@@ -76,7 +76,7 @@ folding sections into the page bodies is still a nothing-is-playing task.
 | `manuals/INSTRUCTIONS.md` (+ `_2` for depth 5-20) | **the page**: the game's manual and a strategy manual distilled, with what runs found folded in, every line labelled FACT / OBSERVED / POLICY / UNTESTED and sourced | every player, before its first keypress |
 | `knowledge/<run>.md` + `records/<run>/` | the **evidence**: each run's own notebook, decisions, keys and replay | a consolidating session; a player only for a line it wants to check |
 | `agents/<family>/COMMON.md` and `<CLASS>.md` | the **playbook**: one model family's own account, written for its own next session | that family only |
-| `ACCUMULATED_KNOWLEDGE.md` | the **export**, outward to borg-reborn-rs; nothing the manuals already say. **Edition 7** covers all 21 runs. `ACCUMULATED_BEHAVIOUR.md` is its companion: who is worth imitating, by character level and net worth, lineage first. The owner calls this the reason the repository exists - its correctness outranks everything else here | the consumer, not players |
+| `ACCUMULATED_KNOWLEDGE.md` | the **export**, outward to Parametrized-Borg; nothing the manuals already say. **Edition 7** covers all 21 runs. `ACCUMULATED_BEHAVIOUR.md` is its companion: who is worth imitating, by character level and net worth, lineage first. The owner calls this the reason the repository exists - its correctness outranks everything else here | the consumer, not players |
 | `prompts/` | the **briefs** worth running twice. A brief is an objective added to `PLAYGAME.txt`, never a replacement | one player each |
 
 **A tip lives on the page, not in a prompt.** `borg_runner prompts` enforces
