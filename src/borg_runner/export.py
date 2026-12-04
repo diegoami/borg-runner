@@ -2,7 +2,7 @@
 
 Everything else here is for playing or for the next player. This is the one
 document written **outward**: `ACCUMULATED_KNOWLEDGE.md` at the root, for
-**borg-reborn-rs**, the Rust Borg being rebuilt, which plays this game without
+**Parametrized-Borg**, the Angband Borg tuned for survivability and long-term play, which plays this game without
 reading a manual and cannot ask a run what it meant. So the export is a
 distillation of the *reports* - what each player concluded, not its keystrokes
 - with the evidence attached and the confidence stated.
@@ -103,9 +103,9 @@ def check(path=None, where=None):
             asks = _asks_of(name, where)
             if asks and int(ask) > asks:
                 problems.append(f'cites {name}#{ask}, past {name}\'s {asks} asks')
-    if 'borg-reborn-rs' not in text:
+    if not any(name in text for name in ('Parametrized-Borg', 'borg-reborn-rs')):
         problems.append('does not say who it is for; the consumer is '
-                        'borg-reborn-rs (docs/EXPORT.md)')
+                        'Parametrized-Borg (docs/EXPORT.md)')
     return problems
 
 

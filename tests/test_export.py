@@ -44,12 +44,12 @@ def an_edition(tmp_path, body):
     return path
 
 
-HEAD = '# knowledge\n\nEdition 2, 2026-11-10.\n\nFor borg-reborn-rs.\n\n'
+HEAD = '# knowledge\n\nEdition 2, 2026-11-10.\n\nFor Parametrized-Borg.\n\n'
 
 
 def test_an_edition_must_be_datable(tmp_path):
     a_record(tmp_path, 'one')
-    path = an_edition(tmp_path, '# knowledge\n\nFor borg-reborn-rs.\n')
+    path = an_edition(tmp_path, '# knowledge\n\nFor Parametrized-Borg.\n')
     problems = export.check(path, tmp_path / 'records')
     assert any('Edition' in problem for problem in problems)
 

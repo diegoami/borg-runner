@@ -5,7 +5,7 @@ player reads, the notebooks it leaves, the playbook its model family keeps.
 This is the one document written **outward**.
 
 [`ACCUMULATED_KNOWLEDGE.md`](../ACCUMULATED_KNOWLEDGE.md), at the root, is for
-**borg-reborn-rs** — the Rust Borg being rebuilt — and for anyone else outside
+**Parametrized-Borg**, the Angband Borg tuned for survivability and long-term play, and for anyone else outside
 this repository who wants what the runs learned without reading ten reports.
 It is a distillation of the **reports**: what each player concluded, with the
 evidence attached and the confidence stated.
@@ -56,7 +56,7 @@ press a key here.
 - **An edition line**: `Edition <n>, <yyyy-mm-dd>`. The check fails without
   one, because a consumer that cannot date the document cannot tell whether it
   predates the runs it cares about.
-- **Who it is for**, naming borg-reborn-rs, and the warning that players do
+- **Who it is for**, naming Parametrized-Borg, and the warning that players do
   not read it.
 - **The corpus**: every run, with model, character, depth, level, asks, turns
   and how it ended, each row linking its report. The numbers come from the

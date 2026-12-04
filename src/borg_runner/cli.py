@@ -618,7 +618,7 @@ def parser():
     p.set_defaults(func=cmd_tools)
 
     p = sub.add_parser('export',
-                       help='the hand-over to the consumer (borg-reborn-rs)')
+                       help='the hand-over to the consumer (Parametrized-Borg)')
     p.add_argument('--check', action='store_true',
                    help='what is wrong with the current edition')
     p.add_argument('--inputs', action='store_true',
